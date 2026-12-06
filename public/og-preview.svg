@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#0f2348" />
+      <stop offset="55%" stop-color="#060f24" />
+      <stop offset="100%" stop-color="#02050f" />
+    </radialGradient>
+    <radialGradient id="treeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d79b" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#d49e4f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff4d6" />
+      <stop offset="50%" stop-color="#f5d79b" />
+      <stop offset="100%" stop-color="#d8a960" />
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)" />
+  <ellipse cx="600" cy="330" rx="340" ry="260" fill="url(#treeGlow)" />
+  <ellipse cx="600" cy="560" rx="520" ry="70" fill="#102140" opacity="0.55" />
+  <path
+    d="M600 105 L609 132 L636 141 L609 150 L600 177 L591 150 L564 141 L591 132 Z"
+    fill="#fff2cc"
+    filter="url(#softGlow)"
+  />
+  <path
+    d="M600 175 C570 250 510 340 465 445 C525 432 675 432 735 445 C690 340 630 250 600 175 Z"
+    fill="#0c2625"
+    stroke="#f5d79b"
+    stroke-opacity="0.35"
+    stroke-width="1.5"
+  />
+  <path
+    d="M520 400 C570 370 650 355 680 325 C640 300 545 290 560 255 C575 225 630 218 618 190"
+    fill="none"
+    stroke="url(#goldText)"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    filter="url(#softGlow)"
+  />
+  <g fill="#ffe8ba" opacity="0.9">
+    <circle cx="560" cy="340" r="4" />
+    <circle cx="645" cy="370" r="4.5" />
+    <circle cx="590" cy="270" r="3.5" />
+    <circle cx="628" cy="310" r="3" />
+    <circle cx="535" cy="410" r="4" />
+    <circle cx="668" cy="418" r="3.5" />
+  </g>
+  <g fill="#c93646" opacity="0.95">
+    <circle cx="615" cy="355" r="6" />
+    <circle cx="565" cy="390" r="6" />
+    <circle cx="585" cy="240" r="4.5" />
+  </g>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#f5d79b" stroke-opacity="0.22" stroke-width="1" />
+  <text x="600" y="510" text-anchor="middle" fill="url(#goldText)" font-family="Georgia, serif" font-size="48" letter-spacing="6">
+    Until Christmas
+  </text>
+  <text x="600" y="555" text-anchor="middle" fill="#dce8ff" fill-opacity="0.82" font-family="serif" font-size="22" letter-spacing="4">
+    等待圣诞 · 每一天，都离奇迹更近一点
+  </text>
+</svg>

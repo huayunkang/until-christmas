@@ -1,0 +1,22 @@
+{
+  "name": "until-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Until Christmas · 等待圣诞 — A cinema-grade real-time 3D Christmas countdown digital artwork.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
